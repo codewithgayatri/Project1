@@ -1,2 +1,2 @@
 # My first git Project 
-My first repo
+My first repo.
